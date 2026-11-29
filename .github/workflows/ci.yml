@@ -4,6 +4,9 @@ on:
   pull_request:
   push:
     branches: [claude/charming-lamport-1b9m74]
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: read
