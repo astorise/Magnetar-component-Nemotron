@@ -125,6 +125,14 @@ def main():
         target.write_text(json.dumps(summary, indent=2, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
         print(f"Audited {len(index)} checkpoint tensor names")
         return
+    known_headers = json.loads(
+        pathlib.Path(__file__).with_name("nano-mamba2-headers.json").read_text(encoding="utf-8")
+    )["sha256_of_raw_headers"]
+
+    def verify_header(shard, digest):
+        if shard in known_headers and known_headers[shard] != digest:
+            raise ValueError(f"header hash changed for {shard}")
+
     if args.sample:
         names = {
             name for name in expected
@@ -135,6 +143,7 @@ def main():
         tensors = {}
         for shard in sorted({index[name] for name in names}):
             shard, digest, entries = fetch_header(shard)
+            verify_header(shard, digest)
             headers[shard] = digest
             for name in names & entries.keys():
                 if index[name] != shard or name in tensors:
@@ -163,6 +172,7 @@ def main():
     tensors = {}
     for shard in sorted(set(index.values())):
         shard, digest, entries = fetch_header(shard)
+        verify_header(shard, digest)
         headers[shard] = digest
         for name in expected & entries.keys():
             if index[name] != shard or name in tensors:
