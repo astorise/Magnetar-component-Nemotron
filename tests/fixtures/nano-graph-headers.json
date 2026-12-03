@@ -1,0 +1,1237 @@
+{
+  "config_sha256": "dd9fa380ac107b0477db5a26108db9febe6378e7bb3966a107944853ec4f76f8",
+  "expert_groups": {
+    "1": {
+      "count": 256,
+      "sha256": "66757357f8df7d4044ac1d975f022016bbe09634b2ab4bbdd122bdf2a481b718"
+    },
+    "10": {
+      "count": 256,
+      "sha256": "279d37eccc579d92ea780bf663db8c0b558d79758a9313164511a26eeb0e77d9"
+    },
+    "13": {
+      "count": 256,
+      "sha256": "09745906bcc3c3e3e841e88aaeb177f4d5498533096faf79627e192f4f495545"
+    },
+    "15": {
+      "count": 256,
+      "sha256": "986a534e411615574a777266706ec1d8bb2651716a106b5325b1753827f928e0"
+    },
+    "17": {
+      "count": 256,
+      "sha256": "c78e54f5c4a6d4a0e975da7d21a3fc500f69d79c9cd9eade8be3abf62bee6c1e"
+    },
+    "20": {
+      "count": 256,
+      "sha256": "020fea0966708c63fd05aa3b2444f277ba107bedd91fb8f6df1354c01c2f1358"
+    },
+    "22": {
+      "count": 256,
+      "sha256": "f7756bb7b90e94ac1bf54c7a44f786d5a38bf10c21446892120dc4dcdc357848"
+    },
+    "24": {
+      "count": 256,
+      "sha256": "62e68261fdf36783a3c9d9a9c711862f2e6c75c95dc04adf163118726e658e13"
+    },
+    "27": {
+      "count": 256,
+      "sha256": "7f3bd100956f24cb1df1c0172b950350508fc5b0cc7f0795a15db0278104f493"
+    },
+    "29": {
+      "count": 256,
+      "sha256": "2d3df7cb90d264abd3f9d700ed80e6153f2615b1a985600013c05ef44c8d80e9"
+    },
+    "3": {
+      "count": 256,
+      "sha256": "8c40990181a9ce2d200548920dfd4a9594f0fc0291f4f8fec26aac0809eb9750"
+    },
+    "31": {
+      "count": 256,
+      "sha256": "73732055ed63f99cf5a6a05317f15bf200ab045da89598b94b875cef70b0f8ac"
+    },
+    "34": {
+      "count": 256,
+      "sha256": "fc0225b957824285acda7f746e951e2a08fd4c3dbb2adcc7685c6060546d32c8"
+    },
+    "36": {
+      "count": 256,
+      "sha256": "d33905babb569d4cf3c42b8bad3c6312284cd68ca4c6d4115aca61f0a7643ed1"
+    },
+    "38": {
+      "count": 256,
+      "sha256": "8c1a8ab871d464ff40ce6b1f10e837af39cdc53fb9b4731b942c3022dc05db21"
+    },
+    "40": {
+      "count": 256,
+      "sha256": "8c94fe8d1c3e3036a80b8779d10b757db8848d1576420191ae2157f3627ebf91"
+    },
+    "43": {
+      "count": 256,
+      "sha256": "b74d3ead8c91c17aba0381da9f5f405d471a9b9ad56b9d02b124ce467cc454f7"
+    },
+    "45": {
+      "count": 256,
+      "sha256": "28e76758d76cf04681a90bb3e7998f5fc9de3c625e354b16503be4e7d9aad050"
+    },
+    "47": {
+      "count": 256,
+      "sha256": "3a068756ad0084d06e3cb037056a253e2e7c710017da8ee41804dbd383e2549d"
+    },
+    "49": {
+      "count": 256,
+      "sha256": "9ea6a110d9a3f865a9718d1cfafb3a02a54d8351e11708eda7519f43697a52f3"
+    },
+    "51": {
+      "count": 256,
+      "sha256": "6c9fa7c6e12d3cc5f6dec591179ec93459aa800936119fc1ac3b631d181f256e"
+    },
+    "6": {
+      "count": 256,
+      "sha256": "e3a8ff59d1d614340ad3d1e31b8c0cc44fe5a712735bc18326dd6ebdd33ac282"
+    },
+    "8": {
+      "count": 256,
+      "sha256": "3b6f332d8dd7b85e618bd80685972c3b109f2ea768b385dd8736dba7db1551c9"
+    }
+  },
+  "index_sha256": "e4f8729dca1df07816a914b620c6c32976c89b74061740507e43d5a0279ff0ad",
+  "revision": "fe4143e388795a58a92974891b2e45092a53dc1d",
+  "sha256_of_raw_headers": {
+    "model-00001-of-00013.safetensors": "77a5f9ac2281aacc2209e622c4dbabb1d1cb78d76796055a765729e868165579",
+    "model-00002-of-00013.safetensors": "4e92047ab276e1137add544bc0efe154750bc92ed9d11755f6edc66968b3e9ab",
+    "model-00003-of-00013.safetensors": "674bb569b412d1dd030eca99fdf53f6d1d778d583617231aa81a14daa6b639a7",
+    "model-00004-of-00013.safetensors": "3dd7b425d03f6647e28930f3e5b39f86170bd9f59ba927b40d25ae848c0ac18f",
+    "model-00005-of-00013.safetensors": "12905f720bf9834c01a9b3b441c57b34808519ff75f53efdfc269d7345832420",
+    "model-00006-of-00013.safetensors": "6dfc38dd10f4b2f50e64e5dd2155106da47802ab8554a44654b7f0e9ebe06fb4",
+    "model-00007-of-00013.safetensors": "061c59038b395f37065e78c4d63f95473338df5f29f9c084976c609a3885c6ea",
+    "model-00008-of-00013.safetensors": "d43fbe69cee1c08d9c06345c4b5b7e932dd302a9b1a7a762728a4f91e27d63ff",
+    "model-00009-of-00013.safetensors": "205403112bbd92ba8a93d26e7da962ab26683dec79417621d4ef9be7d8bc1985",
+    "model-00010-of-00013.safetensors": "9d3b755ee1c5794b1f6174bccf6ceb518d8c9cd0ce1b22f234f04b4924210dc2",
+    "model-00011-of-00013.safetensors": "d8b083bee13b9858c27c9fa64799910662bc2e16f47a720990da5d96b636995a",
+    "model-00012-of-00013.safetensors": "527bbd67148c1718d028ea1806fa243b7c088ecf80a95f1f1c510b9fc6062eb5",
+    "model-00013-of-00013.safetensors": "7988f2178a57aa7339d78df0d416aae032a34ff4cbd019c94353866443d598a5"
+  },
+  "tensors": {
+    "backbone.embeddings.weight": {
+      "dtype": "BF16",
+      "shape": [
+        131072,
+        2688
+      ]
+    },
+    "backbone.layers.0.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.1.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.1.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.1.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.1.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.1.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.10.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.10.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.10.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.10.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.10.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.11.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.12.mixer.k_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.12.mixer.o_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        4096
+      ]
+    },
+    "backbone.layers.12.mixer.q_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        4096,
+        2688
+      ]
+    },
+    "backbone.layers.12.mixer.v_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.12.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.13.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.13.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.13.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.13.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.13.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.14.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.15.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.15.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.15.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.15.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.15.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.16.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.17.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.17.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.17.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.17.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.17.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.18.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.19.mixer.k_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.19.mixer.o_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        4096
+      ]
+    },
+    "backbone.layers.19.mixer.q_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        4096,
+        2688
+      ]
+    },
+    "backbone.layers.19.mixer.v_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.19.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.2.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.20.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.20.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.20.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.20.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.20.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.21.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.22.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.22.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.22.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.22.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.22.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.23.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.24.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.24.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.24.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.24.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.24.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.25.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.26.mixer.k_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.26.mixer.o_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        4096
+      ]
+    },
+    "backbone.layers.26.mixer.q_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        4096,
+        2688
+      ]
+    },
+    "backbone.layers.26.mixer.v_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.26.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.27.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.27.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.27.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.27.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.27.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.28.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.29.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.29.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.29.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.29.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.29.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.3.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.3.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.3.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.3.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.3.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.30.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.31.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.31.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.31.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.31.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.31.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.32.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.33.mixer.k_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.33.mixer.o_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        4096
+      ]
+    },
+    "backbone.layers.33.mixer.q_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        4096,
+        2688
+      ]
+    },
+    "backbone.layers.33.mixer.v_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.33.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.34.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.34.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.34.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.34.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.34.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.35.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.36.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.36.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.36.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.36.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.36.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.37.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.38.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.38.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.38.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.38.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.38.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.39.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.4.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.40.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.40.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.40.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.40.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.40.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.41.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.42.mixer.k_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.42.mixer.o_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        4096
+      ]
+    },
+    "backbone.layers.42.mixer.q_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        4096,
+        2688
+      ]
+    },
+    "backbone.layers.42.mixer.v_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.42.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.43.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.43.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.43.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.43.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.43.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.44.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.45.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.45.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.45.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.45.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.45.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.46.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.47.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.47.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.47.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.47.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.47.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.48.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.49.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.49.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.49.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.49.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.49.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.5.mixer.k_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.5.mixer.o_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        4096
+      ]
+    },
+    "backbone.layers.5.mixer.q_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        4096,
+        2688
+      ]
+    },
+    "backbone.layers.5.mixer.v_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        256,
+        2688
+      ]
+    },
+    "backbone.layers.5.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.50.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.51.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.51.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.51.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.51.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.51.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.6.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.6.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.6.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.6.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.6.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.7.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.8.mixer.gate.e_score_correction_bias": {
+      "dtype": "F32",
+      "shape": [
+        128
+      ]
+    },
+    "backbone.layers.8.mixer.gate.weight": {
+      "dtype": "BF16",
+      "shape": [
+        128,
+        2688
+      ]
+    },
+    "backbone.layers.8.mixer.shared_experts.down_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688,
+        3712
+      ]
+    },
+    "backbone.layers.8.mixer.shared_experts.up_proj.weight": {
+      "dtype": "BF16",
+      "shape": [
+        3712,
+        2688
+      ]
+    },
+    "backbone.layers.8.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.layers.9.norm.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "backbone.norm_f.weight": {
+      "dtype": "BF16",
+      "shape": [
+        2688
+      ]
+    },
+    "lm_head.weight": {
+      "dtype": "BF16",
+      "shape": [
+        131072,
+        2688
+      ]
+    }
+  }
+}
