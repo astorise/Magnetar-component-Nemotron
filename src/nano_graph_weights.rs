@@ -2,8 +2,8 @@
 //!
 //! This is a plan only. It does not read or authenticate payloads, materialize
 //! the multi-gigabyte expert tensors, execute BF16, or qualify full inference.
-//! The caller must validate any dtype not yet audited against an authorized
-//! Safetensors header before decoding it to the graph's f32 representation.
+//! Source storage types and shapes were audited against the pinned checkpoint
+//! headers; a loader must still authenticate the artifact before decoding it.
 
 use crate::layout::{LayerKind, LayerLayout};
 use crate::mamba2_profile::{Mamba2Profile, WeightTransform};
@@ -44,8 +44,8 @@ pub enum Placement {
     ExpertColumns { column_offset: usize },
 }
 
-/// One source tensor. `dtype = None` means its exact storage type has not yet
-/// been audited; it must be verified before an eventual loader uses it.
+/// One source tensor. This pinned profile reports an audited dtype for every
+/// source; `None` remains reserved for any future unaudited profile.
 #[derive(Clone, Debug, Eq, PartialEq)]
 pub struct CheckpointTensor {
     pub name: String,
@@ -96,7 +96,7 @@ impl NanoGraphWeightPlan {
                 "backbone.embeddings.weight",
                 &[VOCABULARY, HIDDEN],
                 &[VOCABULARY, HIDDEN],
-                None,
+                Some(StorageDtype::Bfloat16),
                 Placement::Identity,
             ),
             single(
@@ -104,7 +104,7 @@ impl NanoGraphWeightPlan {
                 "backbone.norm_f.weight",
                 &[HIDDEN],
                 &[HIDDEN],
-                None,
+                Some(StorageDtype::Bfloat16),
                 Placement::Identity,
             ),
             single(
@@ -112,15 +112,14 @@ impl NanoGraphWeightPlan {
                 "lm_head.weight",
                 &[VOCABULARY, HIDDEN],
                 &[HIDDEN, VOCABULARY],
-                None,
+                Some(StorageDtype::Bfloat16),
                 Placement::Transpose,
             ),
         ]
     }
 
-    /// Every graph weight needed by one ordered block. Attention and expert
-    /// shapes follow the pinned NVIDIA module definitions and index; only the
-    /// sample header records their dtypes so far.
+    /// Every graph weight needed by one ordered block. Source shapes and dtypes
+    /// match the audited headers at the pinned NVIDIA checkpoint revision.
     pub fn layer_weights(&self, layer: usize) -> Result<Vec<GraphWeight>, GraphWeightError> {
         let kind = self
             .layout
@@ -134,7 +133,7 @@ impl NanoGraphWeightPlan {
             &format!("{prefix}norm.weight"),
             &[HIDDEN],
             &[HIDDEN],
-            None,
+            Some(StorageDtype::Bfloat16),
             Placement::Identity,
         )];
         match kind {
@@ -196,7 +195,7 @@ impl NanoGraphWeightPlan {
                         &format!("{prefix}mixer.{name}.weight"),
                         &source_shape,
                         &target_shape,
-                        None,
+                        Some(StorageDtype::Bfloat16),
                         Placement::Transpose,
                     ));
                 }
@@ -207,7 +206,7 @@ impl NanoGraphWeightPlan {
                     &format!("{prefix}mixer.gate.weight"),
                     &[EXPERTS, HIDDEN],
                     &[HIDDEN, EXPERTS],
-                    None,
+                    Some(StorageDtype::Bfloat16),
                     Placement::Transpose,
                 ));
                 weights.push(packed_experts(
@@ -229,7 +228,7 @@ impl NanoGraphWeightPlan {
                     &format!("{prefix}mixer.gate.e_score_correction_bias"),
                     &[EXPERTS],
                     &[EXPERTS],
-                    None,
+                    Some(StorageDtype::Float32),
                     Placement::Identity,
                 ));
                 weights.push(single(
@@ -237,7 +236,7 @@ impl NanoGraphWeightPlan {
                     &format!("{prefix}mixer.shared_experts.up_proj.weight"),
                     &[SHARED_INTERMEDIATE, HIDDEN],
                     &[HIDDEN, SHARED_INTERMEDIATE],
-                    None,
+                    Some(StorageDtype::Bfloat16),
                     Placement::Transpose,
                 ));
                 weights.push(single(
@@ -245,7 +244,7 @@ impl NanoGraphWeightPlan {
                     &format!("{prefix}mixer.shared_experts.down_proj.weight"),
                     &[HIDDEN, SHARED_INTERMEDIATE],
                     &[SHARED_INTERMEDIATE, HIDDEN],
-                    None,
+                    Some(StorageDtype::Bfloat16),
                     Placement::Transpose,
                 ));
             }
@@ -293,7 +292,7 @@ fn packed_experts(
             .map(|expert| CheckpointTensor {
                 name: format!("{prefix}mixer.experts.{expert}.{projection}_proj.weight"),
                 shape: vec![output, input],
-                dtype: None,
+                dtype: Some(StorageDtype::Bfloat16),
                 placement: Placement::ExpertColumns {
                     column_offset: expert * output,
                 },

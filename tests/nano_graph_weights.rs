@@ -52,13 +52,24 @@ fn all_graph_sources_match_the_independent_pinned_index() {
 }
 
 #[test]
-fn source_shapes_match_audited_mamba_headers_and_attention_expert_samples() {
+fn every_source_shape_and_dtype_matches_the_audited_checkpoint_headers() {
     let mamba: Value =
         serde_json::from_str(include_str!("fixtures/nano-mamba2-headers.json")).unwrap();
+    let full: Value =
+        serde_json::from_str(include_str!("fixtures/nano-graph-headers.json")).unwrap();
     let sample: Value =
         serde_json::from_str(include_str!("fixtures/nano-graph-header-sample.json")).unwrap();
+    let index: Value =
+        serde_json::from_str(include_str!("fixtures/nano-graph-index.json")).unwrap();
+    assert_eq!(full["revision"], index["revision"]);
+    assert_eq!(full["config_sha256"], index["config_sha256"]);
+    assert_eq!(full["index_sha256"], index["index_sha256"]);
+    assert_eq!(full["sha256_of_raw_headers"].as_object().unwrap().len(), 13);
+    for (name, digest) in mamba["sha256_of_raw_headers"].as_object().unwrap() {
+        assert_eq!(digest, &full["sha256_of_raw_headers"][name]);
+    }
     for (name, digest) in sample["sha256_of_raw_headers"].as_object().unwrap() {
-        assert_eq!(digest, &mamba["sha256_of_raw_headers"][name]);
+        assert_eq!(digest, &full["sha256_of_raw_headers"][name]);
     }
     let plan = plan();
     let mut weights = plan.model_weights();
@@ -70,14 +81,14 @@ fn source_shapes_match_audited_mamba_headers_and_attention_expert_samples() {
         .flat_map(|weight| &weight.sources)
         .map(|source| (source.name.as_str(), source))
         .collect();
-    for (name, metadata) in mamba["tensors"]
-        .as_object()
-        .unwrap()
-        .iter()
-        .chain(sample["tensors"].as_object().unwrap())
-    {
+    let dtype_name = |source: &CheckpointTensor| match source.dtype {
+        Some(StorageDtype::Bfloat16) => "BF16",
+        Some(StorageDtype::Float32) => "F32",
+        None => panic!("{} has no audited storage dtype", source.name),
+    };
+    let check_metadata = |name: &str, metadata: &Value| {
         let source = sources
-            .get(name.as_str())
+            .get(name)
             .unwrap_or_else(|| panic!("missing {name}"));
         let shape: Vec<usize> = metadata["shape"]
             .as_array()
@@ -86,14 +97,62 @@ fn source_shapes_match_audited_mamba_headers_and_attention_expert_samples() {
             .map(|value| value.as_u64().unwrap() as usize)
             .collect();
         assert_eq!(source.shape, shape, "{name}");
-        if let Some(dtype) = source.dtype {
-            let expected = match dtype {
-                StorageDtype::Bfloat16 => "BF16",
-                StorageDtype::Float32 => "F32",
-            };
-            assert_eq!(metadata["dtype"], expected, "{name}");
-        }
+        assert_eq!(metadata["dtype"], dtype_name(source), "{name}");
+    };
+    let mut audited = 0;
+    for (name, metadata) in mamba["tensors"]
+        .as_object()
+        .unwrap()
+        .iter()
+        .chain(full["tensors"].as_object().unwrap())
+    {
+        check_metadata(name, metadata);
+        audited += 1;
     }
+    for (name, metadata) in sample["tensors"].as_object().unwrap() {
+        check_metadata(name, metadata);
+    }
+    // The full audit hashes every expert name, dtype and shape per layer,
+    // sorted exactly as the generator did, without storing weight payloads.
+    for (layer, expected) in full["expert_groups"].as_object().unwrap() {
+        let prefix = format!("backbone.layers.{layer}.mixer.experts.");
+        let mut digest = Sha256::new();
+        let mut count = 0;
+        for source in sources
+            .values()
+            .filter(|source| source.name.starts_with(&prefix))
+        {
+            let shape = source
+                .shape
+                .iter()
+                .map(usize::to_string)
+                .collect::<Vec<_>>()
+                .join(",");
+            digest.update(format!(
+                "{}\t{}\t{shape}\n",
+                source.name,
+                dtype_name(source)
+            ));
+            count += 1;
+        }
+        let actual: String = digest
+            .finalize()
+            .iter()
+            .map(|byte| format!("{byte:02x}"))
+            .collect();
+        assert_eq!(
+            count,
+            expected["count"].as_u64().unwrap() as usize,
+            "layer {layer}"
+        );
+        assert_eq!(
+            actual,
+            expected["sha256"].as_str().unwrap(),
+            "layer {layer}"
+        );
+        audited += count;
+    }
+    assert_eq!(audited, sources.len());
 }
 
 #[test]

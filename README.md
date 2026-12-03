@@ -50,12 +50,10 @@ does not load weights or qualify BF16 execution.
 A separate metadata-only plan maps the checkpoint's 6,243 tensor names onto
 the experimental graph's 401 logical weights, including transposes and the
 column packing of individual routed experts. The names are checked against the
-pinned checkpoint index. Mamba shapes and dtypes are checked against all 184
-previously audited mixer entries; attention and MoE shapes are checked against
-representative headers and the pinned model definitions. Storage dtypes for
-the remaining graph weights are intentionally left unverified and must be
-read from authorized headers. The plan allocates no packed tensors and does
-not implement a loader or qualify the full checkpoint.
+pinned checkpoint index. All 6,243 source shapes and storage dtypes are checked
+against the 13 independently hashed Safetensors headers, including the 5,888
+routed-expert tensors. The plan allocates no packed tensors and does not
+implement a loader or qualify the full checkpoint.
 
 The parser recognizes `M` (Mamba-2), `*` (attention), `-` (dense MLP) and
 `E` (MoE), and tests the factual 52-layer layout of NVIDIA's Nemotron-3 Nano

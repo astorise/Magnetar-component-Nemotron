@@ -81,9 +81,11 @@ or running the published checkpoint are not qualified by this test.
 `e4f8729dca1df07816a914b620c6c32976c89b74061740507e43d5a0279ff0ad`).
 `nano-graph-header-sample.json` records attention layer 5 and MoE layer 1,
 including expert 0, from the first two independently hashed shard headers.
-The remaining attention and expert shapes are derived from the verified model
-source and config; their individual header dtypes have not yet been audited.
-Neither fixture contains weight payloads.
+`nano-graph-headers.json` records the 171 remaining non-expert tensor shapes and
+dtypes, all 13 raw-header hashes, and per-layer hashes covering the names,
+shapes and dtypes of all 5,888 expert tensors. Together with the 184 Mamba
+mixer entries, these verify all 6,243 source tensors. No fixture contains
+weight payloads.
 
 To regenerate the index summary or sample from a previously downloaded index:
 
