@@ -75,3 +75,22 @@ are the sources for these shapes and the default inference time-step limits.
 The config's `time_step_min` and `time_step_max` govern initialization;
 the inference scan defaults to `(0, infinity)`. BF16 execution and loading
 or running the published checkpoint are not qualified by this test.
+
+`nano-graph-index.json` summarizes all 6,243 names from the pinned
+`model.safetensors.index.json` (SHA-256
+`e4f8729dca1df07816a914b620c6c32976c89b74061740507e43d5a0279ff0ad`).
+`nano-graph-header-sample.json` records attention layer 5 and MoE layer 1,
+including expert 0, from the first two independently hashed shard headers.
+The remaining attention and expert shapes are derived from the verified model
+source and config; their individual header dtypes have not yet been audited.
+Neither fixture contains weight payloads.
+
+To regenerate the index summary or sample from a previously downloaded index:
+
+```sh
+python tests/fixtures/generate_nano_graph_headers.py --index /path/to/model.safetensors.index.json --index-only
+python tests/fixtures/generate_nano_graph_headers.py --index /path/to/model.safetensors.index.json --sample
+```
+
+Omitting both modes reads all 13 Safetensors headers with bounded HTTP range
+requests and writes a fuller audit. It does not download tensor payloads.

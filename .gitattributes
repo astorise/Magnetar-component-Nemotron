@@ -1,0 +1,2 @@
+# The pinned configuration is verified byte for byte on every platform.
+tests/fixtures/nano-config.json text eol=lf
