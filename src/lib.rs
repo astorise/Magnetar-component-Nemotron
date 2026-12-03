@@ -4,6 +4,7 @@
 //! references. Full checkpoint ingestion and end-to-end qualification remain
 //! separate work.
 
+#[cfg(target_arch = "wasm32")]
 mod graph;
 pub mod layout;
 pub mod mamba2;
