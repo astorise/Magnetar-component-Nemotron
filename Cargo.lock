@@ -154,13 +154,21 @@ dependencies = [
 ]
 
 [[package]]
+name = "magnetar-component-api"
+version = "0.1.0"
+source = "git+https://github.com/astorise/magnetar-component-api?rev=dbb8623928ccde1ccf35106649d5672bdb4aeb86#dbb8623928ccde1ccf35106649d5672bdb4aeb86"
+dependencies = [
+ "wit-bindgen",
+]
+
+[[package]]
 name = "magnetar-component-nemotron"
 version = "0.1.0"
 dependencies = [
+ "magnetar-component-api",
  "serde",
  "serde_json",
  "sha2",
- "wit-bindgen",
 ]
 
 [[package]]

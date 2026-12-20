@@ -6,19 +6,17 @@
 //! Magnetar state contract; it is not presented as equivalent to that block's
 //! cached execution until a reference profile has been qualified.
 
-wit_bindgen::generate!({
-    path: "wit/model-component-graph.wit",
-    world: "model-component-graph-producer",
-});
-
-use magnetar::model_component_graph::graph_builder::{
-    Attribute, AttributeValue, GraphPhase, KvCacheRole, KvInvolvement, TensorShape, add_node,
-    add_node_outputs, begin_graph, declare_input, finish_graph, kv_resource, recurrent_input,
-    recurrent_output, recurrent_resource, weight_edge,
-};
-use magnetar::model_component_graph::model_config::{
-    self, ArchitectureConfig, ExpertGroupScore, ExpertNormalizationMode, ExpertScoring,
-    HybridDecoderBlock, Mamba2HybridConfig, MoeConfig,
+use magnetar_component_api::v1_15::{
+    Guest, export,
+    magnetar::model_component_graph::graph_builder::{
+        Attribute, AttributeValue, GraphPhase, KvCacheRole, KvInvolvement, TensorShape, add_node,
+        add_node_outputs, begin_graph, declare_input, finish_graph, kv_resource, recurrent_input,
+        recurrent_output, recurrent_resource, weight_edge,
+    },
+    magnetar::model_component_graph::model_config::{
+        self, ArchitectureConfig, ExpertGroupScore, ExpertNormalizationMode, ExpertScoring,
+        HybridDecoderBlock, Mamba2HybridConfig, MoeConfig,
+    },
 };
 
 fn shape(dimensions: Vec<u64>) -> TensorShape {
