@@ -23,4 +23,4 @@ sha2 = "0.11"
 [target.'cfg(target_arch = "wasm32")'.dependencies]
 # The contract: pinned by commit while the crate is in development, and the
 # feature names the contract version this Component targets.
-magnetar-component-api = { git = "https://github.com/astorise/magnetar-component-api", rev = "dbb8623928ccde1ccf35106649d5672bdb4aeb86", features = ["v1_15"] }
+magnetar-component-api = { git = "https://github.com/astorise/magnetar-component-api", rev = "78aa71d7e8fbcffc1e00d93085d95ed99b634ff5", features = ["v1_15"] }
